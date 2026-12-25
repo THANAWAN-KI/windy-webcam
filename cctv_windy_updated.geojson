@@ -5,8 +5,8 @@
     "country": "TH",
     "radius_km": 30.0,
     "estate_count": 70,
-    "camera_count": 64,
-    "generated_at": "2026-12-25T14:47:38.414746+00:00"
+    "camera_count": 66,
+    "generated_at": "2026-12-25T20:14:28.169748+00:00"
   },
   "features": [
     {
@@ -23,7 +23,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "ท่าเรืออุตสาหกรรมมาบตาพุด",
         "DISTANCE_KM": 4.69,
-        "LAST_UPDATED": "2026-12-25T14:42:46.000Z"
+        "LAST_UPDATED": "2026-12-25T20:10:02.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -71,7 +71,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 16.05,
-        "LAST_UPDATED": "2026-12-25T14:40:05.000Z"
+        "LAST_UPDATED": "2026-12-25T14:50:15.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -95,7 +95,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 16.2,
-        "LAST_UPDATED": "2026-12-25T14:40:21.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:01.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -119,7 +119,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 16.78,
-        "LAST_UPDATED": "2026-12-25T14:38:43.000Z"
+        "LAST_UPDATED": "2026-12-25T20:03:48.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -143,7 +143,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 16.95,
-        "LAST_UPDATED": "2026-12-25T14:40:05.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:45.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -167,7 +167,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 17.85,
-        "LAST_UPDATED": "2026-12-25T14:38:42.000Z"
+        "LAST_UPDATED": "2026-12-25T20:13:18.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -191,7 +191,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 17.86,
-        "LAST_UPDATED": "2026-12-25T14:30:16.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:57.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -215,7 +215,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 18.11,
-        "LAST_UPDATED": "2026-12-25T14:41:06.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:16.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -239,7 +239,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 18.14,
-        "LAST_UPDATED": "2026-12-25T14:42:40.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:55.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -263,7 +263,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 18.26,
-        "LAST_UPDATED": "2026-12-25T14:41:04.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:14.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -287,7 +287,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 19.27,
-        "LAST_UPDATED": "2026-12-25T14:40:20.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:00.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -311,7 +311,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 19.29,
-        "LAST_UPDATED": "2026-12-25T14:40:11.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:51.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -335,7 +335,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 19.31,
-        "LAST_UPDATED": "2026-12-25T14:40:20.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:00.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -359,7 +359,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 22.82,
-        "LAST_UPDATED": "2026-12-25T14:38:57.000Z"
+        "LAST_UPDATED": "2026-12-25T20:05:48.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -383,7 +383,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 23.02,
-        "LAST_UPDATED": "2026-12-25T14:40:19.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:00.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -407,7 +407,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบางชัน",
         "DISTANCE_KM": 23.64,
-        "LAST_UPDATED": "2026-12-25T14:40:27.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:07.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -431,7 +431,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมบ้านหว้า",
         "DISTANCE_KM": 12.1,
-        "LAST_UPDATED": "2026-12-25T14:38:43.000Z"
+        "LAST_UPDATED": "2026-12-25T20:13:28.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -455,7 +455,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 7.16,
-        "LAST_UPDATED": "2026-12-25T14:39:52.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:34.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -479,7 +479,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 9.37,
-        "LAST_UPDATED": "2026-12-25T14:43:37.000Z"
+        "LAST_UPDATED": "2026-12-25T20:10:08.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -503,7 +503,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 10.63,
-        "LAST_UPDATED": "2026-12-25T14:40:25.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:05.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -527,7 +527,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 10.63,
-        "LAST_UPDATED": "2026-12-25T14:40:21.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:01.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -551,7 +551,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 11.21,
-        "LAST_UPDATED": "2026-12-25T14:44:02.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:08.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -575,7 +575,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 11.71,
-        "LAST_UPDATED": "2026-12-25T14:44:09.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:34.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -599,7 +599,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 12.27,
-        "LAST_UPDATED": "2026-12-25T14:41:03.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:14.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -623,7 +623,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 12.86,
-        "LAST_UPDATED": "2026-12-25T14:40:06.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:46.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -647,7 +647,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 13.39,
-        "LAST_UPDATED": "2026-12-25T14:40:15.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:55.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -671,7 +671,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 13.76,
-        "LAST_UPDATED": "2026-12-25T14:40:21.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:02.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -695,7 +695,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 15.59,
-        "LAST_UPDATED": "2026-12-25T14:38:27.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:46.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -719,7 +719,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 15.61,
-        "LAST_UPDATED": "2026-12-25T14:41:09.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:48.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -743,7 +743,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 15.64,
-        "LAST_UPDATED": "2026-12-25T14:39:45.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:27.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -767,7 +767,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 16.16,
-        "LAST_UPDATED": "2026-12-25T14:40:04.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:44.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -791,7 +791,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 17.11,
-        "LAST_UPDATED": "2026-12-25T14:40:19.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:59.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -815,7 +815,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 20.97,
-        "LAST_UPDATED": "2026-12-25T14:41:09.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:48.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -839,7 +839,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 22.32,
-        "LAST_UPDATED": "2026-12-25T14:39:53.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:34.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -863,7 +863,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 24.56,
-        "LAST_UPDATED": "2026-12-25T14:44:06.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:32.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -887,7 +887,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมภาคใต้จังหวัดสงขลา",
         "DISTANCE_KM": 25.3,
-        "LAST_UPDATED": "2026-12-25T14:40:25.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:05.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -911,7 +911,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมสมุทรสาคร",
         "DISTANCE_KM": 0.35,
-        "LAST_UPDATED": "2026-12-25T14:40:53.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:08.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -935,7 +935,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมสินสาคร",
         "DISTANCE_KM": 24.7,
-        "LAST_UPDATED": "2026-12-25T14:39:39.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:21.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -959,7 +959,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมหลักชัยเมืองยาง",
         "DISTANCE_KM": 15.11,
-        "LAST_UPDATED": "2026-12-25T14:40:46.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:24.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -983,7 +983,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมหลักชัยเมืองยาง",
         "DISTANCE_KM": 21.53,
-        "LAST_UPDATED": "2026-12-25T14:40:03.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:43.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1007,7 +1007,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอมตะซิตี้ ชลบุรี",
         "DISTANCE_KM": 17.6,
-        "LAST_UPDATED": "2026-12-25T14:40:21.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:02.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1031,7 +1031,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 16.53,
-        "LAST_UPDATED": "2026-12-25T14:20:42.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:24.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1055,7 +1055,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 17.25,
-        "LAST_UPDATED": "2026-12-25T14:30:38.000Z"
+        "LAST_UPDATED": "2026-12-25T18:35:08.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1079,7 +1079,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 17.3,
-        "LAST_UPDATED": "2026-12-25T14:42:45.000Z"
+        "LAST_UPDATED": "2026-12-25T20:10:00.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1103,7 +1103,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 18.47,
-        "LAST_UPDATED": "2026-12-25T14:41:57.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:50.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1127,7 +1127,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 20.48,
-        "LAST_UPDATED": "2026-12-25T14:39:52.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:34.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1151,7 +1151,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 21.01,
-        "LAST_UPDATED": "2026-12-25T14:40:18.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:58.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1175,7 +1175,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 21.01,
-        "LAST_UPDATED": "2026-12-25T14:40:38.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:16.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1199,7 +1199,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอัญธานี",
         "DISTANCE_KM": 21.03,
-        "LAST_UPDATED": "2026-12-25T14:39:52.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:34.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1223,7 +1223,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 9.41,
-        "LAST_UPDATED": "2026-12-25T14:40:27.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:07.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1247,7 +1247,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 10.88,
-        "LAST_UPDATED": "2026-12-25T14:40:32.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:12.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1271,7 +1271,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 11.13,
-        "LAST_UPDATED": "2026-12-25T14:38:07.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:43.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1295,7 +1295,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 11.5,
-        "LAST_UPDATED": "2026-12-25T14:40:20.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:59.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1319,7 +1319,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 13.18,
-        "LAST_UPDATED": "2026-12-25T14:40:25.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:05.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1343,7 +1343,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 13.23,
-        "LAST_UPDATED": "2026-12-25T14:38:07.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:43.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1367,7 +1367,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 13.4,
-        "LAST_UPDATED": "2026-12-25T14:40:27.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:06.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1391,7 +1391,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 14.33,
-        "LAST_UPDATED": "2026-12-25T14:40:26.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:06.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1415,7 +1415,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 14.98,
-        "LAST_UPDATED": "2026-12-25T14:40:21.000Z"
+        "LAST_UPDATED": "2026-12-25T20:07:00.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1439,13 +1439,61 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
         "DISTANCE_KM": 15.2,
-        "LAST_UPDATED": "2026-12-25T14:38:07.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:43.000Z"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           102.7919,
           17.41332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CAMERA": "อุดรธานี: แยกชลประทาน (แยกไดโนเสาร์)",
+        "WEBCAM_ID": "1727840923",
+        "TYPE": "CCTV",
+        "PROVINCE": "จังหวัดอุดรธานี",
+        "COUNTRY": "ประเทศไทย",
+        "IMAGEURL": "https://imgproxy.windy.com/_/preview/plain/current/1727840923/original.jpg?v=2",
+        "WEBURL": "https://windy.com/webcams/1727840923",
+        "PLAYERURL": "https://webcams.windy.com/webcams/public/embed/player/1727840923/day",
+        "STATUS": "ONLINE",
+        "NEAREST_ESTATE": "นิคมอุตสาหกรรมอุดรธานี",
+        "DISTANCE_KM": 15.21,
+        "LAST_UPDATED": "2026-12-25T17:18:11.000Z"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.79197,
+          17.4134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CAMERA": "ตำบลหนองเหียง › ตะวันออกเฉียงเหนือ",
+        "WEBCAM_ID": "1793920418",
+        "TYPE": "CCTV",
+        "PROVINCE": "จังหวัดชลบุรี",
+        "COUNTRY": "ประเทศไทย",
+        "IMAGEURL": "https://imgproxy.windy.com/_/preview/plain/current/1793920418/original.jpg?v=2",
+        "WEBURL": "https://windy.com/webcams/1793920418",
+        "PLAYERURL": "https://webcams.windy.com/webcams/public/embed/player/1793920418/day",
+        "STATUS": "ONLINE",
+        "NEAREST_ESTATE": "นิคมอุตสาหกรรมเกตเวย์ ซิตี้",
+        "DISTANCE_KM": 18.33,
+        "LAST_UPDATED": "2026-12-25T20:09:55.000Z"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.24532,
+          13.47163
         ]
       }
     },
@@ -1463,7 +1511,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมเวิลด์ (ลำพูน)",
         "DISTANCE_KM": 21.35,
-        "LAST_UPDATED": "2026-12-25T14:42:39.000Z"
+        "LAST_UPDATED": "2026-12-25T20:09:54.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1484,7 +1532,7 @@
         "IMAGEURL": "https://imgproxy.windy.com/_/preview/plain/current/1623054222/original.jpg?v=2",
         "WEBURL": "https://windy.com/webcams/1623054222",
         "PLAYERURL": "https://webcams.windy.com/webcams/public/embed/player/1623054222/day",
-        "STATUS": "ONLINE",
+        "STATUS": "OFFLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมเวิลด์ (ลำพูน)",
         "DISTANCE_KM": 24.91,
         "LAST_UPDATED": "2026-12-25T09:51:17.000Z"
@@ -1511,7 +1559,7 @@
         "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมเอเชีย",
         "DISTANCE_KM": 6.23,
-        "LAST_UPDATED": "2026-12-25T14:38:38.000Z"
+        "LAST_UPDATED": "2026-12-25T20:11:58.000Z"
       },
       "geometry": {
         "type": "Point",
@@ -1532,10 +1580,10 @@
         "IMAGEURL": "https://imgproxy.windy.com/_/preview/plain/current/1793917313/original.jpg?v=2",
         "WEBURL": "https://windy.com/webcams/1793917313",
         "PLAYERURL": "https://webcams.windy.com/webcams/public/embed/player/1793917313/day",
-        "STATUS": "OFFLINE",
+        "STATUS": "ONLINE",
         "NEAREST_ESTATE": "นิคมอุตสาหกรรมเฮอร์มีส",
         "DISTANCE_KM": 18.17,
-        "LAST_UPDATED": "2026-12-25T01:38:08.000Z"
+        "LAST_UPDATED": "2026-12-25T20:06:26.000Z"
       },
       "geometry": {
         "type": "Point",
